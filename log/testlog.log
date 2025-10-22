@@ -1,0 +1,250 @@
+2025-10-22 16:33:44,693 [Redmine] INFO  - **** launching browser ****
+2025-10-22 16:33:44,721 [Redmine] INFO  - **** opening url ****
+2025-10-22 16:33:46,922 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 16:33:47,310 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 16:33:48,319 [Redmine] INFO  - **** Login passed ****
+2025-10-22 16:33:48,338 [Redmine] INFO  - **** Click on logout ****
+2025-10-22 16:33:49,529 [Redmine] INFO  - **** Login passed ****
+2025-10-22 16:33:49,770 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 16:33:55,523 [Redmine] INFO  - **** launching browser ****
+2025-10-22 16:33:56,050 [Redmine] INFO  - **** opening url ****
+2025-10-22 16:33:58,634 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 16:33:59,514 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 16:34:00,995 [Redmine] INFO  - **** Login passed ****
+2025-10-22 16:34:01,011 [Redmine] INFO  - **** Click on logout ****
+2025-10-22 16:34:01,847 [Redmine] INFO  - **** Login passed ****
+2025-10-22 16:34:01,862 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 16:34:04,664 [Redmine] INFO  - **** launching browser ****
+2025-10-22 16:34:04,666 [Redmine] INFO  - **** opening url ****
+2025-10-22 16:34:05,648 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 16:34:06,039 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 16:34:07,976 [Redmine] INFO  - **** Login Failed ****
+2025-10-22 16:34:11,093 [Redmine] INFO  - **** launching browser ****
+2025-10-22 16:34:11,097 [Redmine] INFO  - **** opening url ****
+2025-10-22 16:34:11,777 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 16:34:12,165 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 16:34:29,157 [Redmine] INFO  - **** Click on Administration ****
+2025-10-22 16:34:29,696 [Redmine] INFO  - **** Click on users ****
+2025-10-22 16:34:30,373 [Redmine] INFO  - **** Click on Add user btn ****
+2025-10-22 16:34:30,993 [Redmine] INFO  - **** Adding user details ****
+2025-10-22 16:34:32,910 [Redmine] INFO  - **** Click on Create Btn ****
+2025-10-22 16:34:44,007 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 16:34:46,023 [Redmine] INFO  - **** launching browser ****
+2025-10-22 16:34:46,025 [Redmine] INFO  - **** opening url ****
+2025-10-22 16:34:46,566 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 16:34:46,942 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 16:34:47,371 [Redmine] INFO  - **** Click on Administration ****
+2025-10-22 16:34:48,075 [Redmine] INFO  - **** Click on users ****
+2025-10-22 16:34:48,677 [Redmine] INFO  - **** Searching user by email ****
+2025-10-22 16:34:48,906 [Redmine] INFO  - **** Click on Apply Btn ****
+2025-10-22 16:34:49,398 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 17:26:41,460 [Redmine] INFO  - **** launching browser ****
+2025-10-22 17:26:41,486 [Redmine] INFO  - **** opening url ****
+2025-10-22 17:26:42,638 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 17:26:43,016 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 17:26:43,628 [Redmine] INFO  - **** Login passed ****
+2025-10-22 17:26:43,646 [Redmine] INFO  - **** Click on logout ****
+2025-10-22 17:26:44,234 [Redmine] INFO  - **** Login passed ****
+2025-10-22 17:26:44,249 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 17:26:46,568 [Redmine] INFO  - **** launching browser ****
+2025-10-22 17:26:46,571 [Redmine] INFO  - **** opening url ****
+2025-10-22 17:26:47,299 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 17:26:47,631 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 17:26:48,188 [Redmine] INFO  - **** Login Failed ****
+2025-10-22 17:33:32,511 [Redmine] INFO  - **** launching browser ****
+2025-10-22 17:33:32,533 [Redmine] INFO  - **** opening url ****
+2025-10-22 17:33:33,247 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 17:33:33,603 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 17:33:34,044 [Redmine] INFO  - **** Login passed ****
+2025-10-22 17:33:34,064 [Redmine] INFO  - **** Click on logout ****
+2025-10-22 17:33:34,445 [Redmine] INFO  - **** Login passed ****
+2025-10-22 17:33:34,459 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 17:33:36,698 [Redmine] INFO  - **** launching browser ****
+2025-10-22 17:33:36,700 [Redmine] INFO  - **** opening url ****
+2025-10-22 17:33:37,397 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 17:33:37,764 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 17:33:38,257 [Redmine] INFO  - **** Login passed ****
+2025-10-22 17:33:38,273 [Redmine] INFO  - **** Click on logout ****
+2025-10-22 17:33:38,716 [Redmine] INFO  - **** Login passed ****
+2025-10-22 17:33:38,730 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 17:33:41,208 [Redmine] INFO  - **** launching browser ****
+2025-10-22 17:33:41,210 [Redmine] INFO  - **** opening url ****
+2025-10-22 17:33:41,830 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 17:33:42,224 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 17:33:42,750 [Redmine] INFO  - **** Login Failed ****
+2025-10-22 17:34:17,251 [Redmine] INFO  - **** launching browser ****
+2025-10-22 17:34:17,285 [Redmine] INFO  - **** opening url ****
+2025-10-22 17:34:17,914 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 17:34:18,274 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 17:34:18,667 [Redmine] INFO  - **** Click on Administration ****
+2025-10-22 17:34:19,204 [Redmine] INFO  - **** Click on users ****
+2025-10-22 17:34:19,738 [Redmine] INFO  - **** Click on Add user btn ****
+2025-10-22 17:34:20,207 [Redmine] INFO  - **** Adding user details ****
+2025-10-22 17:34:21,719 [Redmine] INFO  - **** Click on Create Btn ****
+2025-10-22 17:34:22,437 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 17:34:24,580 [Redmine] INFO  - **** launching browser ****
+2025-10-22 17:34:24,583 [Redmine] INFO  - **** opening url ****
+2025-10-22 17:34:25,141 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 17:34:25,493 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 17:34:25,877 [Redmine] INFO  - **** Click on Administration ****
+2025-10-22 17:34:26,434 [Redmine] INFO  - **** Click on users ****
+2025-10-22 17:34:27,007 [Redmine] INFO  - **** Searching user by email ****
+2025-10-22 17:34:27,196 [Redmine] INFO  - **** Click on Apply Btn ****
+2025-10-22 17:34:27,654 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 17:38:05,557 [Redmine] INFO  - **** launching browser ****
+2025-10-22 17:38:05,573 [Redmine] INFO  - **** opening url ****
+2025-10-22 17:38:06,106 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 17:38:06,418 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 17:38:06,771 [Redmine] INFO  - **** Click on Administration ****
+2025-10-22 17:38:07,250 [Redmine] INFO  - **** Click on users ****
+2025-10-22 17:38:07,714 [Redmine] INFO  - **** Click on Add user btn ****
+2025-10-22 17:38:08,105 [Redmine] INFO  - **** Adding user details ****
+2025-10-22 17:38:09,191 [Redmine] INFO  - **** Click on Create Btn ****
+2025-10-22 17:38:09,590 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 17:38:11,844 [Redmine] INFO  - **** launching browser ****
+2025-10-22 17:38:11,846 [Redmine] INFO  - **** opening url ****
+2025-10-22 17:38:12,397 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 17:38:12,717 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 17:38:13,120 [Redmine] INFO  - **** Click on Administration ****
+2025-10-22 17:38:13,561 [Redmine] INFO  - **** Click on users ****
+2025-10-22 17:38:14,127 [Redmine] INFO  - **** Searching user by email ****
+2025-10-22 17:38:14,324 [Redmine] INFO  - **** Click on Apply Btn ****
+2025-10-22 17:38:14,714 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 17:39:49,462 [Redmine] INFO  - **** launching browser ****
+2025-10-22 17:39:49,482 [Redmine] INFO  - **** opening url ****
+2025-10-22 17:39:50,005 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 17:39:50,340 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 17:39:50,716 [Redmine] INFO  - **** Login passed ****
+2025-10-22 17:39:50,736 [Redmine] INFO  - **** Click on logout ****
+2025-10-22 17:39:51,108 [Redmine] INFO  - **** Login passed ****
+2025-10-22 17:39:51,122 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 17:39:53,488 [Redmine] INFO  - **** launching browser ****
+2025-10-22 17:39:53,492 [Redmine] INFO  - **** opening url ****
+2025-10-22 17:39:54,168 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 17:39:54,540 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 17:39:54,936 [Redmine] INFO  - **** Login passed ****
+2025-10-22 17:39:54,954 [Redmine] INFO  - **** Click on logout ****
+2025-10-22 17:39:58,594 [Redmine] INFO  - **** Login passed ****
+2025-10-22 17:39:58,608 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 17:40:00,858 [Redmine] INFO  - **** launching browser ****
+2025-10-22 17:40:00,860 [Redmine] INFO  - **** opening url ****
+2025-10-22 17:40:01,443 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 17:40:01,837 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 17:40:02,888 [Redmine] INFO  - **** Login Failed ****
+2025-10-22 17:40:04,773 [Redmine] INFO  - **** launching browser ****
+2025-10-22 17:40:04,793 [Redmine] INFO  - **** opening url ****
+2025-10-22 17:40:05,510 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 17:40:06,043 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 17:40:08,384 [Redmine] INFO  - **** Click on Administration ****
+2025-10-22 17:40:08,907 [Redmine] INFO  - **** Click on users ****
+2025-10-22 17:40:09,377 [Redmine] INFO  - **** Click on Add user btn ****
+2025-10-22 17:40:09,727 [Redmine] INFO  - **** Adding user details ****
+2025-10-22 17:40:11,068 [Redmine] INFO  - **** Click on Create Btn ****
+2025-10-22 17:40:11,666 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 17:40:13,821 [Redmine] INFO  - **** launching browser ****
+2025-10-22 17:40:13,824 [Redmine] INFO  - **** opening url ****
+2025-10-22 17:40:14,618 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 17:40:15,011 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 17:40:17,843 [Redmine] INFO  - **** Click on Administration ****
+2025-10-22 17:40:18,307 [Redmine] INFO  - **** Click on users ****
+2025-10-22 17:40:18,582 [Redmine] INFO  - **** Searching user by email ****
+2025-10-22 17:40:18,742 [Redmine] INFO  - **** Click on Apply Btn ****
+2025-10-22 17:40:19,055 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 17:48:46,642 [Redmine] INFO  - **** launching browser ****
+2025-10-22 17:48:46,709 [Redmine] INFO  - **** opening url ****
+2025-10-22 17:48:47,779 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 17:48:48,042 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 17:48:48,852 [Redmine] INFO  - **** Login passed ****
+2025-10-22 17:48:48,866 [Redmine] INFO  - **** Click on logout ****
+2025-10-22 17:48:49,527 [Redmine] INFO  - **** Login passed ****
+2025-10-22 17:48:49,539 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 17:48:56,732 [Redmine] INFO  - **** launching browser ****
+2025-10-22 17:48:56,741 [Redmine] INFO  - **** opening url ****
+2025-10-22 17:48:57,729 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 17:48:57,952 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 17:48:58,563 [Redmine] INFO  - **** Login passed ****
+2025-10-22 17:48:58,572 [Redmine] INFO  - **** Click on logout ****
+2025-10-22 17:48:58,971 [Redmine] INFO  - **** Login passed ****
+2025-10-22 17:48:59,010 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 17:49:05,994 [Redmine] INFO  - **** launching browser ****
+2025-10-22 17:49:05,996 [Redmine] INFO  - **** opening url ****
+2025-10-22 17:49:07,082 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 17:49:07,367 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 17:49:12,466 [Redmine] INFO  - **** Login Failed ****
+2025-10-22 17:49:18,604 [Redmine] INFO  - **** launching browser ****
+2025-10-22 17:49:18,607 [Redmine] INFO  - **** opening url ****
+2025-10-22 17:49:19,800 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 17:49:20,128 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 17:49:21,303 [Redmine] INFO  - **** Click on Administration ****
+2025-10-22 17:49:22,088 [Redmine] INFO  - **** Click on users ****
+2025-10-22 17:49:23,075 [Redmine] INFO  - **** Click on Add user btn ****
+2025-10-22 17:49:23,829 [Redmine] INFO  - **** Adding user details ****
+2025-10-22 17:49:25,285 [Redmine] INFO  - **** Click on Create Btn ****
+2025-10-22 17:49:26,212 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 17:49:36,290 [Redmine] INFO  - **** launching browser ****
+2025-10-22 17:49:36,292 [Redmine] INFO  - **** opening url ****
+2025-10-22 17:49:41,074 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 17:49:41,326 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 17:49:42,470 [Redmine] INFO  - **** Click on Administration ****
+2025-10-22 17:49:43,122 [Redmine] INFO  - **** Click on users ****
+2025-10-22 17:49:43,634 [Redmine] INFO  - **** Searching user by email ****
+2025-10-22 17:49:43,728 [Redmine] INFO  - **** Click on Apply Btn ****
+2025-10-22 17:49:44,257 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 18:03:35,363 [Redmine] INFO  - **** launching browser ****
+2025-10-22 18:03:35,418 [Redmine] INFO  - **** opening url ****
+2025-10-22 18:03:36,564 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 18:03:36,900 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 18:03:37,598 [Redmine] INFO  - **** Login passed ****
+2025-10-22 18:03:37,913 [Redmine] INFO  - **** Click on logout ****
+2025-10-22 18:03:38,577 [Redmine] INFO  - **** Login passed ****
+2025-10-22 18:03:38,589 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 18:03:46,056 [Redmine] INFO  - **** launching browser ****
+2025-10-22 18:03:46,059 [Redmine] INFO  - **** opening url ****
+2025-10-22 18:03:46,904 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 18:03:47,170 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 18:03:47,866 [Redmine] INFO  - **** Click on Administration ****
+2025-10-22 18:03:48,581 [Redmine] INFO  - **** Click on users ****
+2025-10-22 18:03:49,167 [Redmine] INFO  - **** Click on Add user btn ****
+2025-10-22 18:03:49,780 [Redmine] INFO  - **** Adding user details ****
+2025-10-22 18:03:50,656 [Redmine] INFO  - **** Click on Create Btn ****
+2025-10-22 18:03:51,201 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 18:10:49,929 [Redmine] INFO  - **** launching browser ****
+2025-10-22 18:10:49,953 [Redmine] INFO  - **** opening url ****
+2025-10-22 18:10:50,544 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 18:10:50,686 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 18:10:52,957 [Redmine] INFO  - **** Login passed ****
+2025-10-22 18:10:53,210 [Redmine] INFO  - **** Click on logout ****
+2025-10-22 18:10:55,806 [Redmine] INFO  - **** Login passed ****
+2025-10-22 18:10:55,815 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 18:11:17,799 [Redmine] INFO  - **** launching browser ****
+2025-10-22 18:11:18,084 [Redmine] INFO  - **** opening url ****
+2025-10-22 18:11:23,116 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 18:11:23,239 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 18:11:26,078 [Redmine] INFO  - **** Login passed ****
+2025-10-22 18:11:26,083 [Redmine] INFO  - **** Click on logout ****
+2025-10-22 18:11:26,510 [Redmine] INFO  - **** Login passed ****
+2025-10-22 18:11:26,519 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 18:11:33,904 [Redmine] INFO  - **** launching browser ****
+2025-10-22 18:11:33,906 [Redmine] INFO  - **** opening url ****
+2025-10-22 18:11:35,879 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 18:11:36,102 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 18:11:38,876 [Redmine] INFO  - **** Login Failed ****
+2025-10-22 18:11:43,920 [Redmine] INFO  - **** launching browser ****
+2025-10-22 18:11:43,922 [Redmine] INFO  - **** opening url ****
+2025-10-22 18:11:44,747 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 18:11:45,094 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 18:11:45,928 [Redmine] INFO  - **** Click on Administration ****
+2025-10-22 18:11:46,560 [Redmine] INFO  - **** Click on users ****
+2025-10-22 18:11:47,217 [Redmine] INFO  - **** Click on Add user btn ****
+2025-10-22 18:11:47,779 [Redmine] INFO  - **** Adding user details ****
+2025-10-22 18:11:48,868 [Redmine] INFO  - **** Click on Create Btn ****
+2025-10-22 18:11:49,451 [Redmine] INFO  - **** Closing browser ****
+2025-10-22 18:12:01,876 [Redmine] INFO  - **** launching browser ****
+2025-10-22 18:12:02,154 [Redmine] INFO  - **** opening url ****
+2025-10-22 18:12:09,274 [Redmine] INFO  - **** Providing logging detail ****
+2025-10-22 18:12:09,422 [Redmine] INFO  - **** Click on logging ****
+2025-10-22 18:12:12,257 [Redmine] INFO  - **** Click on Administration ****
+2025-10-22 18:12:15,042 [Redmine] INFO  - **** Click on users ****
+2025-10-22 18:12:16,106 [Redmine] INFO  - **** Searching user by email ****
+2025-10-22 18:12:16,158 [Redmine] INFO  - **** Click on Apply Btn ****
+2025-10-22 18:12:16,729 [Redmine] INFO  - **** Closing browser ****

@@ -1,0 +1,250 @@
+2025-10-22 16:33:44,693 [main] INFO Redmine - **** launching browser ****
+2025-10-22 16:33:44,721 [main] INFO Redmine - **** opening url ****
+2025-10-22 16:33:46,922 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 16:33:47,310 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 16:33:48,319 [main] INFO Redmine - **** Login passed ****
+2025-10-22 16:33:48,338 [main] INFO Redmine - **** Click on logout ****
+2025-10-22 16:33:49,529 [main] INFO Redmine - **** Login passed ****
+2025-10-22 16:33:49,770 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 16:33:55,523 [main] INFO Redmine - **** launching browser ****
+2025-10-22 16:33:56,050 [main] INFO Redmine - **** opening url ****
+2025-10-22 16:33:58,634 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 16:33:59,514 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 16:34:00,995 [main] INFO Redmine - **** Login passed ****
+2025-10-22 16:34:01,011 [main] INFO Redmine - **** Click on logout ****
+2025-10-22 16:34:01,847 [main] INFO Redmine - **** Login passed ****
+2025-10-22 16:34:01,862 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 16:34:04,664 [main] INFO Redmine - **** launching browser ****
+2025-10-22 16:34:04,666 [main] INFO Redmine - **** opening url ****
+2025-10-22 16:34:05,648 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 16:34:06,039 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 16:34:07,976 [main] INFO Redmine - **** Login Failed ****
+2025-10-22 16:34:11,093 [main] INFO Redmine - **** launching browser ****
+2025-10-22 16:34:11,097 [main] INFO Redmine - **** opening url ****
+2025-10-22 16:34:11,777 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 16:34:12,165 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 16:34:29,157 [main] INFO Redmine - **** Click on Administration ****
+2025-10-22 16:34:29,696 [main] INFO Redmine - **** Click on users ****
+2025-10-22 16:34:30,373 [main] INFO Redmine - **** Click on Add user btn ****
+2025-10-22 16:34:30,993 [main] INFO Redmine - **** Adding user details ****
+2025-10-22 16:34:32,910 [main] INFO Redmine - **** Click on Create Btn ****
+2025-10-22 16:34:44,007 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 16:34:46,023 [main] INFO Redmine - **** launching browser ****
+2025-10-22 16:34:46,025 [main] INFO Redmine - **** opening url ****
+2025-10-22 16:34:46,566 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 16:34:46,942 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 16:34:47,371 [main] INFO Redmine - **** Click on Administration ****
+2025-10-22 16:34:48,075 [main] INFO Redmine - **** Click on users ****
+2025-10-22 16:34:48,677 [main] INFO Redmine - **** Searching user by email ****
+2025-10-22 16:34:48,906 [main] INFO Redmine - **** Click on Apply Btn ****
+2025-10-22 16:34:49,398 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 17:26:41,460 [main] INFO Redmine - **** launching browser ****
+2025-10-22 17:26:41,486 [main] INFO Redmine - **** opening url ****
+2025-10-22 17:26:42,638 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 17:26:43,016 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 17:26:43,628 [main] INFO Redmine - **** Login passed ****
+2025-10-22 17:26:43,646 [main] INFO Redmine - **** Click on logout ****
+2025-10-22 17:26:44,234 [main] INFO Redmine - **** Login passed ****
+2025-10-22 17:26:44,249 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 17:26:46,568 [main] INFO Redmine - **** launching browser ****
+2025-10-22 17:26:46,571 [main] INFO Redmine - **** opening url ****
+2025-10-22 17:26:47,299 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 17:26:47,631 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 17:26:48,188 [main] INFO Redmine - **** Login Failed ****
+2025-10-22 17:33:32,511 [main] INFO Redmine - **** launching browser ****
+2025-10-22 17:33:32,533 [main] INFO Redmine - **** opening url ****
+2025-10-22 17:33:33,247 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 17:33:33,603 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 17:33:34,044 [main] INFO Redmine - **** Login passed ****
+2025-10-22 17:33:34,064 [main] INFO Redmine - **** Click on logout ****
+2025-10-22 17:33:34,445 [main] INFO Redmine - **** Login passed ****
+2025-10-22 17:33:34,459 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 17:33:36,698 [main] INFO Redmine - **** launching browser ****
+2025-10-22 17:33:36,700 [main] INFO Redmine - **** opening url ****
+2025-10-22 17:33:37,397 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 17:33:37,764 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 17:33:38,257 [main] INFO Redmine - **** Login passed ****
+2025-10-22 17:33:38,273 [main] INFO Redmine - **** Click on logout ****
+2025-10-22 17:33:38,716 [main] INFO Redmine - **** Login passed ****
+2025-10-22 17:33:38,730 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 17:33:41,208 [main] INFO Redmine - **** launching browser ****
+2025-10-22 17:33:41,210 [main] INFO Redmine - **** opening url ****
+2025-10-22 17:33:41,830 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 17:33:42,224 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 17:33:42,750 [main] INFO Redmine - **** Login Failed ****
+2025-10-22 17:34:17,251 [main] INFO Redmine - **** launching browser ****
+2025-10-22 17:34:17,285 [main] INFO Redmine - **** opening url ****
+2025-10-22 17:34:17,914 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 17:34:18,274 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 17:34:18,667 [main] INFO Redmine - **** Click on Administration ****
+2025-10-22 17:34:19,204 [main] INFO Redmine - **** Click on users ****
+2025-10-22 17:34:19,738 [main] INFO Redmine - **** Click on Add user btn ****
+2025-10-22 17:34:20,207 [main] INFO Redmine - **** Adding user details ****
+2025-10-22 17:34:21,719 [main] INFO Redmine - **** Click on Create Btn ****
+2025-10-22 17:34:22,437 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 17:34:24,580 [main] INFO Redmine - **** launching browser ****
+2025-10-22 17:34:24,583 [main] INFO Redmine - **** opening url ****
+2025-10-22 17:34:25,141 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 17:34:25,493 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 17:34:25,877 [main] INFO Redmine - **** Click on Administration ****
+2025-10-22 17:34:26,434 [main] INFO Redmine - **** Click on users ****
+2025-10-22 17:34:27,007 [main] INFO Redmine - **** Searching user by email ****
+2025-10-22 17:34:27,196 [main] INFO Redmine - **** Click on Apply Btn ****
+2025-10-22 17:34:27,654 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 17:38:05,557 [main] INFO Redmine - **** launching browser ****
+2025-10-22 17:38:05,573 [main] INFO Redmine - **** opening url ****
+2025-10-22 17:38:06,106 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 17:38:06,418 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 17:38:06,771 [main] INFO Redmine - **** Click on Administration ****
+2025-10-22 17:38:07,250 [main] INFO Redmine - **** Click on users ****
+2025-10-22 17:38:07,714 [main] INFO Redmine - **** Click on Add user btn ****
+2025-10-22 17:38:08,105 [main] INFO Redmine - **** Adding user details ****
+2025-10-22 17:38:09,191 [main] INFO Redmine - **** Click on Create Btn ****
+2025-10-22 17:38:09,590 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 17:38:11,844 [main] INFO Redmine - **** launching browser ****
+2025-10-22 17:38:11,846 [main] INFO Redmine - **** opening url ****
+2025-10-22 17:38:12,397 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 17:38:12,717 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 17:38:13,120 [main] INFO Redmine - **** Click on Administration ****
+2025-10-22 17:38:13,561 [main] INFO Redmine - **** Click on users ****
+2025-10-22 17:38:14,127 [main] INFO Redmine - **** Searching user by email ****
+2025-10-22 17:38:14,324 [main] INFO Redmine - **** Click on Apply Btn ****
+2025-10-22 17:38:14,714 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 17:39:49,462 [main] INFO Redmine - **** launching browser ****
+2025-10-22 17:39:49,482 [main] INFO Redmine - **** opening url ****
+2025-10-22 17:39:50,005 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 17:39:50,340 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 17:39:50,716 [main] INFO Redmine - **** Login passed ****
+2025-10-22 17:39:50,736 [main] INFO Redmine - **** Click on logout ****
+2025-10-22 17:39:51,108 [main] INFO Redmine - **** Login passed ****
+2025-10-22 17:39:51,122 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 17:39:53,488 [main] INFO Redmine - **** launching browser ****
+2025-10-22 17:39:53,492 [main] INFO Redmine - **** opening url ****
+2025-10-22 17:39:54,168 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 17:39:54,540 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 17:39:54,936 [main] INFO Redmine - **** Login passed ****
+2025-10-22 17:39:54,954 [main] INFO Redmine - **** Click on logout ****
+2025-10-22 17:39:58,594 [main] INFO Redmine - **** Login passed ****
+2025-10-22 17:39:58,608 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 17:40:00,858 [main] INFO Redmine - **** launching browser ****
+2025-10-22 17:40:00,860 [main] INFO Redmine - **** opening url ****
+2025-10-22 17:40:01,443 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 17:40:01,837 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 17:40:02,888 [main] INFO Redmine - **** Login Failed ****
+2025-10-22 17:40:04,773 [main] INFO Redmine - **** launching browser ****
+2025-10-22 17:40:04,793 [main] INFO Redmine - **** opening url ****
+2025-10-22 17:40:05,510 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 17:40:06,043 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 17:40:08,384 [main] INFO Redmine - **** Click on Administration ****
+2025-10-22 17:40:08,907 [main] INFO Redmine - **** Click on users ****
+2025-10-22 17:40:09,377 [main] INFO Redmine - **** Click on Add user btn ****
+2025-10-22 17:40:09,727 [main] INFO Redmine - **** Adding user details ****
+2025-10-22 17:40:11,068 [main] INFO Redmine - **** Click on Create Btn ****
+2025-10-22 17:40:11,666 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 17:40:13,821 [main] INFO Redmine - **** launching browser ****
+2025-10-22 17:40:13,824 [main] INFO Redmine - **** opening url ****
+2025-10-22 17:40:14,618 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 17:40:15,011 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 17:40:17,843 [main] INFO Redmine - **** Click on Administration ****
+2025-10-22 17:40:18,307 [main] INFO Redmine - **** Click on users ****
+2025-10-22 17:40:18,582 [main] INFO Redmine - **** Searching user by email ****
+2025-10-22 17:40:18,742 [main] INFO Redmine - **** Click on Apply Btn ****
+2025-10-22 17:40:19,055 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 17:48:46,642 [main] INFO Redmine - **** launching browser ****
+2025-10-22 17:48:46,709 [main] INFO Redmine - **** opening url ****
+2025-10-22 17:48:47,779 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 17:48:48,042 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 17:48:48,852 [main] INFO Redmine - **** Login passed ****
+2025-10-22 17:48:48,866 [main] INFO Redmine - **** Click on logout ****
+2025-10-22 17:48:49,527 [main] INFO Redmine - **** Login passed ****
+2025-10-22 17:48:49,539 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 17:48:56,732 [main] INFO Redmine - **** launching browser ****
+2025-10-22 17:48:56,741 [main] INFO Redmine - **** opening url ****
+2025-10-22 17:48:57,729 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 17:48:57,952 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 17:48:58,563 [main] INFO Redmine - **** Login passed ****
+2025-10-22 17:48:58,572 [main] INFO Redmine - **** Click on logout ****
+2025-10-22 17:48:58,971 [main] INFO Redmine - **** Login passed ****
+2025-10-22 17:48:59,010 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 17:49:05,994 [main] INFO Redmine - **** launching browser ****
+2025-10-22 17:49:05,996 [main] INFO Redmine - **** opening url ****
+2025-10-22 17:49:07,082 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 17:49:07,367 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 17:49:12,466 [main] INFO Redmine - **** Login Failed ****
+2025-10-22 17:49:18,604 [main] INFO Redmine - **** launching browser ****
+2025-10-22 17:49:18,607 [main] INFO Redmine - **** opening url ****
+2025-10-22 17:49:19,800 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 17:49:20,128 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 17:49:21,303 [main] INFO Redmine - **** Click on Administration ****
+2025-10-22 17:49:22,088 [main] INFO Redmine - **** Click on users ****
+2025-10-22 17:49:23,075 [main] INFO Redmine - **** Click on Add user btn ****
+2025-10-22 17:49:23,829 [main] INFO Redmine - **** Adding user details ****
+2025-10-22 17:49:25,285 [main] INFO Redmine - **** Click on Create Btn ****
+2025-10-22 17:49:26,212 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 17:49:36,290 [main] INFO Redmine - **** launching browser ****
+2025-10-22 17:49:36,292 [main] INFO Redmine - **** opening url ****
+2025-10-22 17:49:41,074 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 17:49:41,326 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 17:49:42,470 [main] INFO Redmine - **** Click on Administration ****
+2025-10-22 17:49:43,122 [main] INFO Redmine - **** Click on users ****
+2025-10-22 17:49:43,634 [main] INFO Redmine - **** Searching user by email ****
+2025-10-22 17:49:43,728 [main] INFO Redmine - **** Click on Apply Btn ****
+2025-10-22 17:49:44,257 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 18:03:35,363 [main] INFO Redmine - **** launching browser ****
+2025-10-22 18:03:35,418 [main] INFO Redmine - **** opening url ****
+2025-10-22 18:03:36,564 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 18:03:36,900 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 18:03:37,598 [main] INFO Redmine - **** Login passed ****
+2025-10-22 18:03:37,913 [main] INFO Redmine - **** Click on logout ****
+2025-10-22 18:03:38,577 [main] INFO Redmine - **** Login passed ****
+2025-10-22 18:03:38,589 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 18:03:46,056 [main] INFO Redmine - **** launching browser ****
+2025-10-22 18:03:46,059 [main] INFO Redmine - **** opening url ****
+2025-10-22 18:03:46,904 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 18:03:47,170 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 18:03:47,866 [main] INFO Redmine - **** Click on Administration ****
+2025-10-22 18:03:48,581 [main] INFO Redmine - **** Click on users ****
+2025-10-22 18:03:49,167 [main] INFO Redmine - **** Click on Add user btn ****
+2025-10-22 18:03:49,780 [main] INFO Redmine - **** Adding user details ****
+2025-10-22 18:03:50,656 [main] INFO Redmine - **** Click on Create Btn ****
+2025-10-22 18:03:51,201 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 18:10:49,929 [main] INFO Redmine - **** launching browser ****
+2025-10-22 18:10:49,953 [main] INFO Redmine - **** opening url ****
+2025-10-22 18:10:50,544 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 18:10:50,686 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 18:10:52,957 [main] INFO Redmine - **** Login passed ****
+2025-10-22 18:10:53,210 [main] INFO Redmine - **** Click on logout ****
+2025-10-22 18:10:55,806 [main] INFO Redmine - **** Login passed ****
+2025-10-22 18:10:55,815 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 18:11:17,799 [main] INFO Redmine - **** launching browser ****
+2025-10-22 18:11:18,084 [main] INFO Redmine - **** opening url ****
+2025-10-22 18:11:23,116 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 18:11:23,239 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 18:11:26,078 [main] INFO Redmine - **** Login passed ****
+2025-10-22 18:11:26,083 [main] INFO Redmine - **** Click on logout ****
+2025-10-22 18:11:26,510 [main] INFO Redmine - **** Login passed ****
+2025-10-22 18:11:26,519 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 18:11:33,904 [main] INFO Redmine - **** launching browser ****
+2025-10-22 18:11:33,906 [main] INFO Redmine - **** opening url ****
+2025-10-22 18:11:35,879 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 18:11:36,102 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 18:11:38,876 [main] INFO Redmine - **** Login Failed ****
+2025-10-22 18:11:43,920 [main] INFO Redmine - **** launching browser ****
+2025-10-22 18:11:43,922 [main] INFO Redmine - **** opening url ****
+2025-10-22 18:11:44,747 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 18:11:45,094 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 18:11:45,928 [main] INFO Redmine - **** Click on Administration ****
+2025-10-22 18:11:46,560 [main] INFO Redmine - **** Click on users ****
+2025-10-22 18:11:47,217 [main] INFO Redmine - **** Click on Add user btn ****
+2025-10-22 18:11:47,779 [main] INFO Redmine - **** Adding user details ****
+2025-10-22 18:11:48,868 [main] INFO Redmine - **** Click on Create Btn ****
+2025-10-22 18:11:49,451 [main] INFO Redmine - **** Closing browser ****
+2025-10-22 18:12:01,876 [main] INFO Redmine - **** launching browser ****
+2025-10-22 18:12:02,154 [main] INFO Redmine - **** opening url ****
+2025-10-22 18:12:09,274 [main] INFO Redmine - **** Providing logging detail ****
+2025-10-22 18:12:09,422 [main] INFO Redmine - **** Click on logging ****
+2025-10-22 18:12:12,257 [main] INFO Redmine - **** Click on Administration ****
+2025-10-22 18:12:15,042 [main] INFO Redmine - **** Click on users ****
+2025-10-22 18:12:16,106 [main] INFO Redmine - **** Searching user by email ****
+2025-10-22 18:12:16,158 [main] INFO Redmine - **** Click on Apply Btn ****
+2025-10-22 18:12:16,729 [main] INFO Redmine - **** Closing browser ****
